@@ -1,4 +1,4 @@
-# INSTALLING STAR
+# Installing STAR
 
 1. Download STAR
 
@@ -15,6 +15,14 @@ brew install gcc
 ```
 
 3. Make STAR.
+```
+
+# Installing HTSeq
+
+1. Open Python environment
+2. Install HTSeq
+```
+pip3 install HTSeq
 ```
 source % make STARforMacStatic CXX=/opt/homebrew/Cellar/gcc/13.2.0/bin/g++-13 CXXFLAGS_SIMD=-std=c++11
 ```
