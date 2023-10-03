@@ -1,4 +1,4 @@
-# STAR
+# INSTALLING STAR
 
 1. Download STAR
 
