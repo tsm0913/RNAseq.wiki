@@ -8,7 +8,11 @@ cd STAR-2.7.11a
 ```
 
 2. Brew gcc
-```brew install gcc```
+```
+brew install gcc
+```
 
 3. Make STAR.
-```source % make STARforMacStatic CXX=/opt/homebrew/Cellar/gcc/13.2.0/bin/g++-13 CXXFLAGS_SIMD=-std=c++11```
+```
+source % make STARforMacStatic CXX=/opt/homebrew/Cellar/gcc/13.2.0/bin/g++-13 CXXFLAGS_SIMD=-std=c++11
+```
