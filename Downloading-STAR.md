@@ -18,7 +18,7 @@ brew install gcc
 ```
 source % make STARforMacStatic CXX=/opt/homebrew/Cellar/gcc/13.2.0/bin/g++-13 CXXFLAGS_SIMD=-std=c++11
 ```
-
+_Note, an error may arise from the STAR compilation, especially if using a different C++. Run source % make clean before trying anything else if this occurs._
 # Installing HTSeq
 
 1. Open Python environment
@@ -27,4 +27,3 @@ source % make STARforMacStatic CXX=/opt/homebrew/Cellar/gcc/13.2.0/bin/g++-13 CX
 pip3 install HTSeq
 ```
 
-_Note, an error may arise from the STAR compilation, especially if using a different C++. Run source % make clean before trying anything else if this occurs._
