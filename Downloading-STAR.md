@@ -3,3 +3,7 @@
 tar -xzf 2.7.11a.tar.gz
 cd STAR-2.7.11a
 --2023-10-01 16:28:18--  https://github.com/alexdobin/STAR/archive/2.7.11a.tar.gz```
+2. Brew gcc
+```brew install gcc```
+3. Make STAR.
+```source % make STARforMacStatic CXX=/opt/homebrew/Cellar/gcc/13.2.0/bin/g++-13 CXXFLAGS_SIMD=-std=c++11```
