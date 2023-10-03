@@ -27,6 +27,7 @@ _Note, an error may arise from the STAR compilation, especially if using a diffe
 pip3 install HTSeq;
 pip3 install biomart;
 pip3 install conorm;
+pip3 install pydeseq2;
 ```
 
 
