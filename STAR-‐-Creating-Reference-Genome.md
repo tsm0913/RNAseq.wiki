@@ -4,9 +4,9 @@ cd /Users/tsm/Documents/Date/Genomes/M33
 ```
 2. Make 'index' directory
 ```
-mkdir index
+mkdir index_overhang100
 ```
 3. Generate reference genome
 ```
-/Users/tsm/STAR-2.7.11a/source/STAR --runThreadN 16 --runMode genomeGenerate --genomeDir /index --genomeFastaFiles GRCm39.primary_assembly.genome.fa --sjdbGTFfile gencode.vM33.primary_assembly.basic.annotation.gtf --sjdbOverhang 60
+/Users/tsm/STAR-2.7.11a/source/STAR --runThreadN 16 --runMode genomeGenerate --genomeDir /index_overhang100 --genomeFastaFiles GRCm39.primary_assembly.genome.fa --sjdbGTFfile gencode.vM33.primary_assembly.basic.annotation.gtf --sjdbOverhang 100
 ```
