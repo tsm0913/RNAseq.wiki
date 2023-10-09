@@ -5,9 +5,9 @@
 
 ```
 for f in echo */; do
-echo $f
-cd $(pwd)/$f
-echo *
-cd $(pwd)/..
+echo $f;
+cd $(pwd)/$f;
+echo *;
+cd $(pwd)/..;
 done
 ```
