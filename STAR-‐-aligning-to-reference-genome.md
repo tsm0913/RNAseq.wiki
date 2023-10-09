@@ -9,5 +9,6 @@ for f in */; do
 cd $(pwd)/$f;
 echo *(.);
 cd $(pwd)/..;
-done
+done;
+unset datestr;
 ```
