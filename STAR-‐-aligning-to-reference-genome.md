@@ -4,12 +4,14 @@
 ```
 
 ```
+overhang_length=100;
 datestr=$(date +"%Y_%m%d");
 for f in */; do
 cd $(pwd)/$f;
-/Users/tsm/STAR-2.7.11a/source/STAR --genomeDir /Users/tsm/Documents/Date/Genomes/M33/index_overhang100 --runThreadN 16 -- readFilesIn *(.) --readFilesCommand gunzip -c --outFileNamePrefix Outputs_STAR_$datestr/;
+/Users/tsm/STAR-2.7.11a/source/STAR --genomeDir /Users/tsm/Documents/Date/Genomes/M33/index_overhang$overhang_length --runThreadN 16 -- readFilesIn *(.) --readFilesCommand gunzip -c --outFileNamePrefix Outputs_STAR_$datestr/;
 echo *(.);
 cd $(pwd)/..;
 done;
 unset datestr;
+unset overhang_length;
 ```
