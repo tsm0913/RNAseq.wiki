@@ -5,7 +5,6 @@
 
 ```
 for f in */; do
-echo $f;
 cd $(pwd)/$f;
 echo *(.);
 cd $(pwd)/..;
