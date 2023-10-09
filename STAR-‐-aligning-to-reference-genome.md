@@ -7,9 +7,13 @@
 ```
 cd 
 ```
+2. Set the index file parameter and other run-specific variables.
 ```
 overhang_length=100;
 datestr=$(date +"%Y_%m%d");
+```
+3. Run STAR recursively for all of the fastqs from the sequencing run.
+```
 for f in */; do
 cd $(pwd)/$f;
 /Users/tsm/STAR-2.7.11a/source/STAR --genomeDir /Users/tsm/Documents/Date/Genomes/M33/index_overhang$overhang_length --runThreadN 16 -- readFilesIn *(.) --readFilesCommand gunzip -c --outFileNamePrefix Outputs_STAR_$datestr/;
