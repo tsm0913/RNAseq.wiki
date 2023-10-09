@@ -4,7 +4,7 @@
 ```
 
 ```
-for f in $(pwd) do
+for f in $(pwd); do
 > echo $f
 done
 ```
