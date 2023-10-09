@@ -4,7 +4,7 @@
 ```
 
 ```
-for f in echo */; do
+for f in */; do
 echo $f;
 cd $(pwd)/$f;
 echo *;
