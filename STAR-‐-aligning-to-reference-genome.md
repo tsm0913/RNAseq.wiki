@@ -4,7 +4,10 @@
 ```
 
 ```
-for f in $(pwd); do
-> echo $f
+for f in echo */; do
+echo $f
+cd $f
+echo *
+cd ..
 done
 ```
