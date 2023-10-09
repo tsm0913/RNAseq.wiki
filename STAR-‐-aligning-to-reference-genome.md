@@ -4,6 +4,7 @@
 ```
 
 ```
+datestr=$(date +"%Y_%m%d");
 for f in */; do
 cd $(pwd)/$f;
 echo *(.);
