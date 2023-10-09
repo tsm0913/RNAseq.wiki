@@ -6,8 +6,8 @@
 ```
 for f in echo */; do
 echo $f
-cd $f
+cd $(pwd)/$f
 echo *
-cd ..
+cd $(pwd)/..
 done
 ```
