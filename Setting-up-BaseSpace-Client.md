@@ -8,7 +8,7 @@ HTTPS_PROXY=$HTTP_PROXY;
 
 2. Define experiment name:
 ```
-echo What is the sequencing project name?;
+echo What is the sequencing project name?
 read experimentID;
 ```
 
