@@ -8,8 +8,7 @@ HTTPS_PROXY=$HTTP_PROXY;
 
 2. Define experiment name:
 ```
-echo What is the sequencing project name?
-read experimentID;
+read -p "What is the sequencing project name?" experimentID 
 ```
 
 2. Run authentication to set up basespace cli:
