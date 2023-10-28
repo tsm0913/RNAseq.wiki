@@ -27,5 +27,5 @@ unset experimentID;
 
 4. Download FastQs demultiplexed by basespace:
 ```
-basespace_cli_v2 download project --id {YOUR/ID/HERE} -o /media/storageC/tibby/seqData
+basespace_cli_v2 download project --id $experimentID -o /media/storageC/tibby/seqData
 ```
