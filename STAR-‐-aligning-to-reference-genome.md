@@ -9,7 +9,7 @@ cd
 ```
 2. Set the index file parameter and other run-specific variables.
 ```
-overhang_length=100;
+overhang_length=60;
 datestr=$(date +"%Y_%m%d");
 ```
 3. Run STAR recursively for all of the fastqs from the sequencing run.
