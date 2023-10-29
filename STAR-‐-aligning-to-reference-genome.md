@@ -17,7 +17,7 @@ datestr=$(date +"%Y_%m%d");
 ```
 for f in */; do
 cd $(pwd)/$f;
-/Users/TSM_MS/STAR-2.7.11a/source/STAR --genomeDir /Users/TSM_MS/Documents/Date/Genomes/M33/index_overhang$overhang_length --runThreadN 16 -- readFilesIn *(.) --readFilesCommand gunzip -c --outFileNamePrefix Outputs_STAR_$datestr/;
+/Users/TSM_MS/STAR-2.7.11a/source/STAR --genomeDir /Users/TSM_MS/Documents/Date_MS/Genomes/M33/index_overhang$overhang_length --runThreadN 16 -- readFilesIn *(.) --readFilesCommand gunzip -c --outFileNamePrefix Outputs_STAR_$datestr/;
 echo *(.);
 cd $(pwd)/..;
 done;
