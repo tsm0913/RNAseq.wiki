@@ -12,8 +12,22 @@ cd
 overhang_length=60;
 datestr=$(date +"%Y_%m%d");
 ```
+
 3. Run STAR recursively for all of the fastqs from the sequencing run.
 ```
+for f in */; do
+cd $(pwd)/$f;
+/Users/TSM_MS/STAR-2.7.11a/source/STAR --genomeDir /Users/TSM_MS/Documents/Date/Genomes/M33/index_overhang$overhang_length --runThreadN 16 -- readFilesIn *(.) --readFilesCommand gunzip -c --outFileNamePrefix Outputs_STAR_$datestr/;
+echo *(.);
+cd $(pwd)/..;
+done;
+unset datestr;
+unset overhang_length;
+```
+
+```
+overhang_length=60;
+datestr=$(date +"%Y_%m%d");
 for f in */; do
 cd $(pwd)/$f;
 /Users/TSM_MS/STAR-2.7.11a/source/STAR --genomeDir /Users/TSM_MS/Documents/Date/Genomes/M33/index_overhang$overhang_length --runThreadN 16 -- readFilesIn *(.) --readFilesCommand gunzip -c --outFileNamePrefix Outputs_STAR_$datestr/;
