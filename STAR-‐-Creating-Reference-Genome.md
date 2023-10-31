@@ -28,8 +28,8 @@ unset overhang_length;
 
 ```
 overhang_length=60;
-cd /Users/tsm/Documents/Date/Genomes/mm10_ORs;
+cd /Users/TSM_MS/Documents/Date_MS/Genomes/mm10_ORs;
 mkdir index_overhang$overhang_length;
-/Users/tsm/STAR-2.7.11a/source/STAR --runThreadN 16 --runMode genomeGenerate --genomeDir $(pwd)/index_overhang$overhang_length/ --genomeFastaFiles IS_merged_CodingTranscriptsHS_transcripts_egfp_tdtom_lacz.fasta --sjdbGTFfile IS_merged_CodingTranscriptsHS.gtf --sjdbOverhang $overhang_length;
+/Users/TSM_MS/STAR-2.7.11a/source/STAR --runThreadN 16 --runMode genomeGenerate --genomeDir $(pwd)/index_overhang$overhang_length/ --genomeFastaFiles IS_merged_CodingTranscriptsHS_transcripts_egfp_tdtom_lacz.fasta --sjdbGTFfile IS_merged_CodingTranscriptsHS.gtf --sjdbOverhang $overhang_length;
 unset overhang_length;
 ```
