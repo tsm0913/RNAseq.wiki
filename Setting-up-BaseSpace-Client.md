@@ -29,3 +29,18 @@ mkdir /media/storageC/tibby/seqData/$experimentID;
 basespace_cli_v2 download project --id $experimentID -o /media/storageC/tibby/seqData/$experimentID;
 unset experimentID;
 ```
+
+
+```
+export PATH=$PATH:/media/storageA/hani/software/;
+https_proxy=$http_proxy;
+HTTPS_PROXY=$HTTP_PROXY;
+read -p "What is the sequencing project name? " experimentID;
+basespace_cli_v2 auth;
+basespace_cli_v2 list project;
+basespace_cli_v2 list runs;
+mkdir /media/storageC/tibby/seqData/$experimentID;
+basespace_cli_v2 download project --id $experimentID -o /media/storageC/tibby/seqData/$experimentID;
+unset experimentID;
+
+```
