@@ -21,12 +21,12 @@ basespace_cli_v2 list runs
 
 4. Make a directory for the sequencing experiment:
 ```
-mkdir /media/storageC/tibby_aphrodite/seqData/$experimentID;
+mkdir /media/storageC/tsmAphrodite/seqData/$experimentID;
 ```
 
 4. Download FastQs demultiplexed by basespace:
 ```
-basespace_cli_v2 download project --id $experimentID -o /media/storageC/tibby_aphrodite/seqData/$experimentID;
+basespace_cli_v2 download project --id $experimentID -o /media/storageC/tsmAphrodite/seqData/$experimentID;
 unset experimentID;
 ```
 
